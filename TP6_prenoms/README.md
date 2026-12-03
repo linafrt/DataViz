@@ -6,21 +6,45 @@ Comment la popularité des prénoms évolue-t-elle en France entre 1900 et 2022 
 
 J'ai exclu les 38 797 lignes dont l'année est inconnue (XXXX). Les prénoms rares regroupés et les libellés manquants sont conservés dans les totaux annuels, mais exclus des classements et des recherches individuelles. Les années non publiées ne sont pas remplacées par zéro. Pour comparer des années de tailles différentes, je calcule le nombre d'attributions pour 1 000 naissances enregistrées du même sexe et de la même année.
 
-## Partie 1 — Intégrité graphique
+## Partie 1 – Intégrité des visualisations
 
-Support : [GoldenViz](https://goldenviz.org/fr/integrity.html).
+Support de cours : [GoldenViz – Intégrité](https://goldenviz.org/fr/integrity.html)
 
-| Règle | Problème | Conséquence | Correction |
-|---|---|---|---|
-| 17 — Échelle | Barres avec origine tronquée | Écarts amplifiés | Partir de zéro |
-| 18 — Graphique adapté | Forme inadaptée aux données | Comparaison difficile ou trompeuse | Courbes pour le temps, barres pour les catégories |
-| 19 — Palette continue | Couleurs arc-en-ciel irrégulières | Fausses ruptures | Dégradé ordonné ou divergent adapté |
-| 20 — Doubles axes | Deux échelles dans une figure | Ressemblances artificielles | Séparer les mesures ou utiliser une unité commune |
-| 21 — Aires | Surface remplie avec origine tronquée | Importance visuelle gonflée | Ancrer les aires à zéro |
-| 22 — Proportions | Figure trop haute ou trop large | Pentes exagérées ou aplaties | Dimensions équilibrées |
-| 23 — Histogramme | Classes trop fines ou trop larges | Bruit amplifié ou structure masquée | Tester des intervalles adaptés |
-| 24 — Couleurs catégorielles | Couleur changeant de signification | Confusion entre catégories | Garder une convention explicite |
-| 25 — Écarts signés | Absence de repère zéro | Sens et ampleur des écarts mal perçus | Afficher la référence zéro |
+### Règle 17 – Échelle appropriée
+
+Lorsqu'un graphique en barres utilise un axe qui ne commence pas à zéro, les différences entre les valeurs peuvent paraître beaucoup plus importantes qu'elles ne le sont réellement. Pour éviter cette mauvaise interprétation, il faut faire commencer les barres à zéro afin de respecter les proportions.
+
+### Règle 18 – Choix du type de graphique
+
+Un graphique mal adapté aux données peut rendre la comparaison difficile ou donner une mauvaise interprétation des résultats. Il faut donc choisir le type de graphique en fonction des informations à représenter. Par exemple, les courbes sont adaptées aux évolutions dans le temps, tandis que les barres facilitent la comparaison entre différentes catégories.
+
+### Règle 19 – Palette de couleurs continue
+
+L'utilisation d'une palette arc-en-ciel pour représenter des valeurs numériques peut donner l'impression qu'il existe des différences importantes entre des valeurs pourtant proches. Il est préférable d'utiliser un dégradé progressif ou une palette divergente adaptée aux données.
+
+### Règle 20 – Éviter les doubles axes
+
+L'utilisation de deux axes avec des échelles différentes sur un même graphique peut donner l'impression que deux variables évoluent de la même manière, alors que ce n'est pas forcément le cas. Pour éviter cette confusion, il est préférable de séparer les graphiques ou d'utiliser une unité commune lorsque cela est possible.
+
+### Règle 21 – Base des graphiques en aires
+
+Lorsqu'un graphique en aires ne commence pas à zéro, la surface colorée peut donner une impression trompeuse de l'importance des valeurs. Il faut donc faire partir les aires de zéro pour conserver des proportions représentatives des données.
+
+### Règle 22 – Rapport hauteur/largeur
+
+Un graphique trop haut ou trop large peut modifier la perception d'une évolution. Une hausse peut sembler très importante sur un graphique étroit et haut, alors qu'elle paraît faible sur un graphique très large. Il faut donc choisir des dimensions équilibrées pour ne pas déformer visuellement les tendances.
+
+### Règle 23 – Classes d'un histogramme
+
+Des intervalles trop petits peuvent faire ressortir des variations peu significatives, tandis que des intervalles trop grands peuvent masquer certaines caractéristiques de la distribution. Il est donc important de tester plusieurs largeurs de classes pour choisir celle qui représente le mieux les données.
+
+### Règle 24 – Cohérence des couleurs catégorielles
+
+Lorsqu'une même couleur change de signification d'un graphique à l'autre, le lecteur peut facilement confondre les catégories. Il faut donc conserver une convention de couleurs cohérente et expliquer leur signification lorsque cela est nécessaire.
+
+### Règle 25 – Référence zéro pour les écarts
+
+L'absence de référence à zéro dans un graphique représentant des variations positives et négatives peut rendre difficile l'identification des hausses et des baisses. Il faut donc afficher clairement la ligne zéro afin de faciliter la comparaison du sens et de l'importance des écarts.
 
 ## Partie 2 — Tableau de bord
 
