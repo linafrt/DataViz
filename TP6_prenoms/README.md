@@ -46,14 +46,23 @@ Les tendances changent au fil du temps : Marie représente environ 205 attributi
 
 Entre 2000 et 2022, parmi les prénoms féminins publiés aux deux dates, Alba présente la plus forte hausse (+9,38 attributions pour 1 000 naissances féminines enregistrées) et Léa le plus fort recul (-22,26 pour 1 000). Ces écarts ne sont pas des pourcentages de variation et ne décrivent pas les fluctuations intermédiaires.
 
-### Règles appliquées
+### Règles d'intégrité appliquées
 
-- 17 : les barres du classement commencent à zéro.
-- 18 : les courbes montrent l'évolution annuelle, les barres comparent les prénoms.
-- 20 : un seul indicateur et une seule échelle verticale à la fois.
-- 22 : les graphiques utilisent des dimensions adaptées à leur contenu.
-- 24 : bleu pour les hausses et orange pour les baisses ; les courbes sélectionnées ont des couleurs distinctes, conservées pendant la session tant que cela ne crée pas de doublon.
-- 25 : la ligne zéro sépare clairement les variations positives et négatives.
+Pour garantir une représentation fidèle des données et éviter les erreurs d'interprétation, j'ai appliqué plusieurs règles d'intégrité graphique étudiées dans le support GoldenViz :
+
+- **Règle 17 – Échelle appropriée :** j'ai fait commencer les barres du classement à zéro pour ne pas exagérer les différences entre les prénoms.
+
+- **Règle 18 – Type de graphique :** j'ai utilisé des courbes pour représenter l'évolution des prénoms dans le temps et des barres pour faciliter les comparaisons.
+
+- **Règle 20 – Éviter les doubles axes :** j'ai choisi d'afficher un seul indicateur à la fois, le nombre d'attributions ou la fréquence pour 1 000 naissances, afin d'éviter toute confusion.
+
+- **Règle 22 – Rapport hauteur/largeur cohérent :** j'ai adapté les dimensions des graphiques pour ne pas déformer visuellement les évolutions et les différences.
+
+- **Règle 24 – Cohérence des couleurs catégorielles :** j'ai utilisé des couleurs distinctes pour différencier les prénoms. Le bleu représente les hausses de popularité et l'orange les baisses dans le troisième graphique.
+
+- **Règle 25 – Référence zéro pour les valeurs divergentes :** j'ai ajouté une ligne de référence à zéro pour distinguer clairement les variations positives et négatives.
+
+Ces choix permettent de faciliter la lecture des graphiques tout en évitant les représentations trompeuses.
 
 ### Limites
 
